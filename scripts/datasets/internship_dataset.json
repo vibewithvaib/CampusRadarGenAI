@@ -1,0 +1,9 @@
+[
+    //example
+  {
+    "internship_id": "I001",
+    "document_id": "I001",
+    "document_type": "internship",
+    "content": "Internship Details\n\nInternship ID: I001\nCompany: TechNova Solutions\nRole: Java Backend Developer Intern\nLocation: Pune, Maharashtra\nMode: Hybrid\nDuration: 6 Months\nStipend: ₹30000/month\n\nEligibility:\nBachelor's degree in Computer Engineering, Information Technology, Computer Science, or equivalent.\n\nRequired Skills:\nJava\nSpring Boot\nSpring Security\nHibernate\nJPA\nREST APIs\nMySQL\nGit\n\nPreferred Skills:\nRedis\nDocker\nJUnit\nMaven\n\nResponsibilities:\nDevelop REST APIs using Spring Boot.\nDesign and optimize MySQL database schemas.\nImplement authentication using Spring Security.\nWrite unit tests.\nDebug and optimize backend services.\nCollaborate with frontend developers.\nParticipate in Agile sprint meetings.\n\nGood to Have:\nKnowledge of Microservices.\nBasic AWS knowledge.\n\nJoining: Immediate"
+  }
+]

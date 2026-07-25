@@ -1,0 +1,13 @@
+{
+    "total_candidates": 30,
+    "total_internships": 20,
+    "candidate_recommendation_tests": 20,
+    "internship_recommendation_tests": 30,
+    "total_queries": 50,
+    "average_scores": {
+        "answer_relevancy": 0.447,
+        "faithfulness": 1.0,
+        "context_precision": 0.6857,
+        "context_recall": 0.9014
+    }
+}

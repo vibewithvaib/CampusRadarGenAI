@@ -1,0 +1,7 @@
+[
+  //example
+  {
+    "candidate_id": "C001",
+    "expected_internships": ["I001", "I004", "I003", "I005"]
+  }
+]

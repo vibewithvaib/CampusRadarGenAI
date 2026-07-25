@@ -1,0 +1,9 @@
+[
+    //example
+    {
+    "candidate_id": "C001",
+    "document_id": "C009",
+    "document_type": "candidate",
+    "content": "Candidate Profile\n\nCandidate ID: C009\nFull Name: Vikram More\nEducation: Bachelor of Engineering in Computer Engineering, KJ Somaiya College of Engineering, Graduated 2025, CGPA: 8.95\nLocation: Mumbai\n\nTechnical Skills:\nPython, FastAPI, MySQL, SQLAlchemy, Docker, GitHub Actions, Redis, JWT\n\nProjects:\n1. Online Food Delivery Backend.\n2. E-Learning REST API.\n3. Authentication Microservice.\n\nInternship Experience:\nBackend Engineering Intern at SmartSoft Technologies.\nBuilt scalable APIs, optimized database queries, implemented authentication and authorization.\n\nCertifications:\nFastAPI Professional\nPython REST API Development\n\nPreferred Role:\nBackend Engineer\nPython Developer\n\nSoft Skills:\nTeamwork, Communication, Time Management\n\nAvailability:\nImmediate"
+  }
+]
